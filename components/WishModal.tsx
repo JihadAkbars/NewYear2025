@@ -60,7 +60,7 @@ const WishModal: React.FC<WishModalProps> = ({ onClose, onSubmit, existingWishes
                   rows={4}
                   value={wishText}
                   onChange={(e) => setWishText(e.target.value)}
-                  placeholder="In 2025, I hope that..."
+                  placeholder="In 2026, I hope that..."
                   className="w-full bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-gold-500/50 transition-all text-white resize-none placeholder:text-gray-700"
                 />
               </div>
