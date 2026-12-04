@@ -37,7 +37,7 @@ const WishModal: React.FC<WishModalProps> = ({ onClose, onSubmit, existingWishes
               Future Wishes
             </h3>
             <p className="text-gray-400 text-sm font-light mb-8">
-              Write down your hopes and best prayers for 2025.
+              Write down your hopes and best prayers for 2026.
             </p>
             
             <form onSubmit={handleSubmit} className="space-y-6">
