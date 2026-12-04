@@ -142,7 +142,7 @@ const MainCelebration: React.FC<MainCelebrationProps> = ({ timezone, reduceEffec
             className="px-8 py-3 rounded-full bg-white/5 border border-white/10 hover:border-gold-500/50 hover:bg-gold-500/10 transition-all duration-300 group"
           >
             <span className="text-sm font-light tracking-widest uppercase group-hover:text-gold-400 transition-colors">
-              Write a Wish 2025
+              Write a Wish 2026
             </span>
           </button>
           
