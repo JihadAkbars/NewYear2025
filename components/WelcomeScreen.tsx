@@ -22,7 +22,7 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart }) => {
           A Magical New Year<br/>Experience
         </h1>
         <p className="text-gray-400 font-light text-sm md:text-base leading-relaxed mb-12 max-w-lg mx-auto">
-          Prepare your heart for a cinematic transition into 2026. 
+          Prepare your heart for a cinematic transition into 2025. 
           A night of light, sound, and future hopes awaits you.
         </p>
 
