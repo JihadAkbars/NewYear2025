@@ -78,7 +78,7 @@ const App: React.FC = () => {
       {/* Footer */}
       <footer className="fixed bottom-4 left-0 right-0 text-center z-50 pointer-events-none opacity-40 hover:opacity-100 transition-opacity">
         <p className="text-[10px] tracking-[0.2em] font-light uppercase">
-          Copyright © 2025 JHDZ Happy New Year
+          Copyright © 2026 JHDZ Happy New Year
         </p>
       </footer>
     </div>
